@@ -1,0 +1,24 @@
+# PlatformIO compilations and editor settings
+.pio/
+.vscode/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# MPASM build artifacts
+*.ERR
+*.err
+*.O
+*.o
+*.HEX
+*.hex
+*.LST
+*.lst
+
+# Local logs
+*.log
+
+# Temporary Microsoft Word lock files
+~$*.docx
+
